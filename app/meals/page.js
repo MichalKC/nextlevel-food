@@ -5,3 +5,7 @@ export default function MealsPage() {
         </main>
     );
 }
+
+export const metadata = {
+    title: 'All Meals – NextLevel Food',
+};
